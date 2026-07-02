@@ -1,0 +1,14 @@
+<p>student works!</p>
+
+<div style="background-color: red;">
+    <h1>{{student.name}}</h1>
+    <h1>{{student.score}}</h1>
+
+
+    <input type="text" placeholder="הכנס שם" [(ngModel)]="newName" />
+    <input type="number" placeholder="הכנס ציון" [(ngModel)]="newScore" />
+    <button (click)="addStudent()">עריכה</button>
+
+</div>
+
+<button (click)="newList()">מחיקת המשתמש</button>

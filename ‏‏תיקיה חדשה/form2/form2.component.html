@@ -1,0 +1,16 @@
+<Form [formGroup]="form">
+    <input placeholder="שם " formControlName="name" />
+    <div *ngIf="form.controls.name.invalid">
+        <div *ngIf="form.controls.name.errors?.['required']">שדה חובה</div>
+        <!-- <div *ngIf="form.controls.name.errors?">חובה להכיל לפחות 3 תווים </div> -->
+    </div>
+     <br />
+    <input placeholder="גיל" formControlName="age" />
+    <div *ngIf="form.controls.age.errors?.['min']">חובה להזין ערך חיובי</div>
+    <div *ngIf="form.controls.age.errors?.['max']">שדה גיל חייב להיות קטן מ- 120</div>
+
+    <br />
+
+    <button type="submit" [disabled]="!form.valid">אישור</button>
+
+</Form>

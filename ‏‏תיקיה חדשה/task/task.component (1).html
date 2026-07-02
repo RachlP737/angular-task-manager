@@ -1,0 +1,44 @@
+<!-- <main>
+    <div id="bloc">
+        <h1>לעשות שעורי בית ב angular</h1>
+    </div>
+</main> -->
+
+<!-- <h1>לוח המשימות {{ name }}</h1> -->
+
+
+
+
+  <div id="bloc1">
+    <h1>לוח המשימות של {{ name }}</h1>
+  </div>
+  <div id="task-container">
+    <div
+    *ngFor="let task of tasks"
+    [ngStyle]="{ 'background-color': task.isComplete ? 'lightgreen' : 'orange' }"
+    style="padding: 15px; margin: 10px; border-radius: 8px; border: 1px solid #ccc"
+    >
+    <h3>{{ task.title}}</h3>
+    <p>{{ task.description }}</p>
+    <p><strong>תאריך יעד:</strong> {{ task.dueDate | date: 'dd/MM/yyyy' }}</p>
+    <button (click)="toggleTask(task)">
+      <span *ngIf="task.isComplete">סמן כלא הושלם</span>
+      <span *ngIf="!task.isComplete">סמן כהושלם</span>
+    </button>
+    </div>
+    <!-- <p>1. {{ savetask }}</p> -->
+  </div>
+
+
+
+  <!-- <div id="bloc3">
+      <input type="text" [(ngModel)]="currenttask" placeholder="ערכי משימה">
+    </div>
+  <div id="bloc4">
+    <button *ngIf="currenttask !== ''" (click)="saveTask()">
+        שמירה
+      </button>
+  </div> -->
+
+
+  <app-parent></app-parent>

@@ -1,0 +1,28 @@
+<p>task works!</p>
+<h1>
+    {{title}}
+</h1>
+<input [value]="myNumber" [disabled]="flag" />
+<input placeholder="שם פרטי" [(ngModel)]="firstName" />
+<button (click)="save()">שליחה</button>
+
+
+<h1 *ngIf="score1==100; else not100">עברת בהכצטינות!</h1>
+<!-- <ng-template #not10660>
+    <h1> חgdfyhfgjבל מאוד!</h1>
+</ng-template> -->
+<ng-template #not100>
+    <h1> חבל מאוד!</h1>
+</ng-template>
+
+
+<!-- <h1 *ngIf="score1!=100"> חבל מאוד!</h1> -->
+
+
+<li *ngFor="let x of students;let i=index">
+    <h1 [ngClass]="{`score100`:x.score>=90}">{{i+1}} שלום לך {{x.name}}</h1>
+</li>
+
+<!-- <h1[] *ngIf="score1==100; else not100">עברת בהכצטינות!</h1> -->
+
+<app-parent></app-parent>

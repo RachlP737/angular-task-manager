@@ -1,0 +1,28 @@
+<h1 *ngIf="scoreMichael==100">מיכאל כל הכבוד!!!!</h1>
+
+<h1 *ngIf="scoreDavid==100;else not100">דוד כל הכבוד!!</h1>
+<ng-template #not100>
+    <h1>לא נורא דוד</h1>
+</ng-template>
+<li *ngFor="let score of classScore;let i=index;let f=first">
+    <!-- <span *ngIf="f" [ngClass]="{ `first`:score=100}">אני הראשון</span> -->
+    <!-- <h1 [ngClass]="{`score100`:score >=90}">{{i+1}} שלום לך {{x.name}}</h1> -->
+
+    <p>{{i+1}}.{{score}}</p>
+</li>
+
+
+
+
+<li *ngFor="let x of students;let i=index">
+    <h1 [ngClass]="{`score100`:x.score>=90}" [ngStyle]="{`font-size`:x.score+'px'}">{{i+1}} שלום לך {{x.name}}</h1>
+</li>
+
+
+
+<li *ngFor="let s of students;let ind=index">
+    <app-student [(student)]="students[ind]" (addstudentToParrent)="newStudent($event,ind)" ></app-student>
+</li>
+
+
+<button (click)="changeName()"></button>

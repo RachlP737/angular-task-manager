@@ -1,0 +1,20 @@
+h1{
+    font-size: xx-large;
+    text-align: center;  
+}
+#bloc1{
+    background-color: aqua;
+    text-align: center;  
+}
+#bloc2{
+    background-color: rgb(81, 255, 0);
+    text-align: center;  
+}
+#bloc3{
+    background-color: rgb(212, 61, 89);
+    text-align: center;  
+}
+#bloc4{
+    background-color: rgb(124, 175, 175);
+    text-align: center;  
+}
